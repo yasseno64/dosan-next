@@ -1,5 +1,6 @@
 import Hero from "../components/Hero";
 import Static from "../components/Static";
+import AboutUs from "../components/AboutUs";
 import Insights from "../components/Insights";
 import ar from "../locales/ar.json";
 import en from "../locales/en.json";
@@ -18,6 +19,7 @@ export default async function HomePage({
     <div>
       <Hero t={dict.Hero} />
       <Static lang={lang as "ar" | "en"} t={dict.Static} />
+      <AboutUs lang={lang as "ar" | "en"} t={dict.AboutUs} />
       <Insights lang={lang as "ar" | "en"} t={dict.Insights} />
     </div>
   );
