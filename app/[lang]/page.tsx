@@ -6,6 +6,7 @@ import CalculatorsSection from "../components/CalculatorsSection"
 import Services from "../components/Services";
 import Projects from "../components/Projects";
 import Partners from "../components/Partners"
+import Clients from "../components/Clients"
 import Insights from "../components/Insights";
 import ar from "../locales/ar.json";
 import en from "../locales/en.json";
@@ -30,6 +31,7 @@ export default async function HomePage({
       <Services lang={lang as "ar" | "en"} t={dict.Services} />
       <Projects lang={lang as "ar" | "en"} t={dict.Projects} />
       <Partners lang={lang as "ar" | "en"} t={dict.Partners}/>
+      <Clients lang={lang as "ar" | "en"} t={dict.ClientsMarquee}/>
       <Insights lang={lang as "ar" | "en"} t={dict.Insights} />
     </div>
   );
