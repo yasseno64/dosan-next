@@ -5,6 +5,7 @@ import KitchenSolution from "../components/KitchenSolution";
 import CalculatorsSection from "../components/CalculatorsSection"
 import Services from "../components/Services";
 import Projects from "../components/Projects";
+import Partners from "../components/Partners"
 import Insights from "../components/Insights";
 import ar from "../locales/ar.json";
 import en from "../locales/en.json";
@@ -27,7 +28,8 @@ export default async function HomePage({
       <KitchenSolution lang={lang as "ar" | "en"} t={dict.KitchenSolution} />    
       <CalculatorsSection lang={lang as "ar" | "en"} t={dict.Calculators}/>
       <Services lang={lang as "ar" | "en"} t={dict.Services} />
-      <Projects lang={lang as "ar" | "en"} t={dict.Projects}     />
+      <Projects lang={lang as "ar" | "en"} t={dict.Projects} />
+      <Partners lang={lang as "ar" | "en"} t={dict.Partners}/>
       <Insights lang={lang as "ar" | "en"} t={dict.Insights} />
     </div>
   );
