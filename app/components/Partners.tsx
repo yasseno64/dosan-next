@@ -1,3 +1,5 @@
+import AnimatedSection from "../animations/AnimatedSection";
+
 const PARTNERS = [
   {
     id: "oxycom",
@@ -24,6 +26,7 @@ type Props = {
 export default function Partners({ lang, t }: Props) {
   return (
     <section id="partners" className="bg-[#f5f5f2] py-16 px-4 md:px-12 lg:px-16 font-sans">
+      <AnimatedSection>
       <div className="max-w-7xl mx-auto">
         <div className="mb-10 sm:mb-12">
           <div className="flex items-center gap-2 text-emerald-600 text-xs sm:text-sm font-semibold tracking-wider mb-2">
@@ -76,6 +79,7 @@ export default function Partners({ lang, t }: Props) {
           })}
         </div>
       </div>
+      </AnimatedSection>
     </section>
   );
 }

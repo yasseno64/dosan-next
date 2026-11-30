@@ -1,3 +1,5 @@
+import AnimatedSection from "../animations/AnimatedSection";
+
 type Props = {
   lang: "ar" | "en";
   t: any; 
@@ -8,6 +10,7 @@ export default function KitchenSolution({ lang, t }: Props) {
 
   return (
     <section id="kitchen" className="bg-[#f5f5f2] py-[clamp(80px,11vw,186px)] px-[clamp(16px,5vw,64px)]">
+      <AnimatedSection>
       <div className="max-w-[1400px] mx-auto grid grid-cols-[repeat(auto-fit,minmax(min(100%,320px),1fr))] gap-[clamp(32px,5vw,72px)] items-center">
 
         {/* content */}
@@ -56,6 +59,7 @@ export default function KitchenSolution({ lang, t }: Props) {
           />
         </div>
       </div>
+      </AnimatedSection>
     </section>
   );
 }

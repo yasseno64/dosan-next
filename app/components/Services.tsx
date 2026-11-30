@@ -1,3 +1,5 @@
+import AnimatedSection from "../animations/AnimatedSection";
+
 const SERVICES = [
   { id: "kitchen", img: "https://dosanenergy.com/assets/dosan-oxycom-units.webp" },
   { id: "idec", img: "https://dosanenergy.com/assets/dosan-hero.webp" },
@@ -19,6 +21,7 @@ export default function Services({ lang, t }: Props) {
 
   return (
     <section id="services" className="w-full bg-[#043742] pb-[100px]">
+      <AnimatedSection>
       {/* Header */}
       <div className="mx-auto w-full max-w-[1400px] px-[clamp(16px,4vw,64px)] pt-[clamp(28px,6vw,72px)] pb-[clamp(24px,4vw,48px)] flex flex-col md:flex-row md:items-end md:justify-between gap-6">
         <div>
@@ -78,6 +81,7 @@ export default function Services({ lang, t }: Props) {
           ))}
         </div>
       </div>
+      </AnimatedSection>
     </section>
   );
 }

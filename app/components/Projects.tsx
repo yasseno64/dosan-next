@@ -1,5 +1,6 @@
 
 import ProjectHoverImage from "../animations/ProjectHoverImage";
+import AnimatedSection from "../animations/AnimatedSection";
 
 const PROJECTS = [
   { id: "alfanar", image: "/dosan-hero.webp" },
@@ -18,6 +19,7 @@ export default function Projects({ lang, t }: Props) {
 
   return (
     <section id="projects" className="bg-white py-[clamp(80px,11vw,168px)] px-[clamp(16px,5vw,64px)]">
+      <AnimatedSection>
       <div className="max-w-[1440px] mx-auto">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-[clamp(28px,4vw,56px)]">
           <div>
@@ -69,6 +71,7 @@ export default function Projects({ lang, t }: Props) {
           })}
         </div>
       </div>
+      </AnimatedSection>
     </section>
   );
 }

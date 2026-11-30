@@ -1,3 +1,5 @@
+import AnimatedSection from "../animations/AnimatedSection";
+
 type ToolId = "tool1" | "tool2";
 
 const TOOLS: { id: ToolId; borderColor: string; tagColor: string }[] = [
@@ -15,6 +17,7 @@ export default function CalculatorsSection({ lang, t }: Props) {
 
   return (
     <section id="calculators" className="bg-white py-[clamp(68px,9vw,132px)] px-[clamp(16px,5vw,64px)]">
+      <AnimatedSection>
       <div className="max-w-[1400px] mx-auto grid grid-cols-[repeat(auto-fit,minmax(min(100%,300px),1fr))] gap-[clamp(28px,4vw,64px)] items-center">
 
         {/* content */}
@@ -66,6 +69,7 @@ export default function CalculatorsSection({ lang, t }: Props) {
           ))}
         </div>
       </div>
+      </AnimatedSection>
     </section>
   );
 }

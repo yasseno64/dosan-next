@@ -1,3 +1,5 @@
+import AnimatedSection from "../animations/AnimatedSection";
+
 type Props = {
   lang: "ar" | "en";
   t: any;
@@ -8,6 +10,7 @@ export default function AboutUs({ lang, t }: Props) {
 
   return (
     <section id="about" className="bg-slate950 py-[clamp(80px,11vw,168px)] px-[clamp(16px,5vw,64px)]">
+      <AnimatedSection>
       <div className="max-w-[1400px] mx-auto grid grid-cols-[repeat(auto-fit,minmax(min(100%,320px),1fr))] gap-[clamp(32px,5vw,80px)] items-stretch">
         {/* Content */}
         <div className="flex flex-col gap-6 opacity-100 transition-all duration-600 ease-[cubic-bezier(0.16,1,0.3,1)]">
@@ -70,6 +73,7 @@ export default function AboutUs({ lang, t }: Props) {
           />
         </div>
       </div>
+      </AnimatedSection>
     </section>
   );
 }

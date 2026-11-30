@@ -1,5 +1,6 @@
 import CountUp from "../animations/CountUp";
 import MouseGlow from "../animations/MouseGlow";
+import AnimatedSection from "../animations/AnimatedSection";
 type Props = {
   lang: "ar" | "en";
   t: any; 
@@ -25,6 +26,7 @@ export default function Static({ lang, t }: Props) {
       }}
     >
         <MouseGlow />
+      <AnimatedSection>
       <div className="mx-auto max-w-[1500px] px-5 py-16 md:px-8 lg:px-12 xl:px-16">
         <div className="flex flex-col items-start gap-4 lg:mb-16">
           <span className="inline-flex rounded-full px-3 py-1 text-[12px] font-medium text-[#0D7A62]">
@@ -72,6 +74,7 @@ export default function Static({ lang, t }: Props) {
           ))}
         </div>
       </div>
+      </AnimatedSection>
     </section>
   );
 }

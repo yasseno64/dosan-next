@@ -17,15 +17,11 @@ const AnimatedSection = ({ children, className = "" }: AnimatedSectionProps) => 
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-
           el.style.transition =
             "opacity 0.9s ease, transform 1s cubic-bezier(0.22, 1, 0.36, 1)";
           el.style.opacity = "1";
           el.style.transform = "translateY(0)";
-        } else {
-          el.style.transition = "opacity 0.25s ease, transform 0.25s ease";
-          el.style.opacity = "0";
-          el.style.transform = "translateY(80px)";
+          observer.unobserve(el);
         }
       },
       { threshold: 0.12 }
