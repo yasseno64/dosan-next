@@ -3,6 +3,7 @@ import Static from "../components/Static";
 import AboutUs from "../components/AboutUs";
 import KitchenSolution from "../components/KitchenSolution"; 
 import CalculatorsSection from "../components/CalculatorsSection"
+import Services from "../components/Services";
 import Insights from "../components/Insights";
 import ar from "../locales/ar.json";
 import en from "../locales/en.json";
@@ -24,6 +25,7 @@ export default async function HomePage({
       <AboutUs lang={lang as "ar" | "en"} t={dict.AboutUs} />
       <KitchenSolution lang={lang as "ar" | "en"} t={dict.KitchenSolution} />    
       <CalculatorsSection lang={lang as "ar" | "en"} t={dict.Calculators}/>
+      <Services lang={lang as "ar" | "en"} t={dict.Services} />
       <Insights lang={lang as "ar" | "en"} t={dict.Insights} />
     </div>
   );
