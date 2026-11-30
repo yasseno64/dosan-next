@@ -1,3 +1,5 @@
+import AnimatedSection from "../animations/AnimatedSection";
+
 type Props = {
   lang: "ar" | "en";
   t: any;
@@ -10,6 +12,7 @@ export default function Insights({ lang, t }: Props) {
       id="insights"
       className="bg-white px-[clamp(16px,5vw,64px)] py-[clamp(80px,11vw,168px)]"
     >
+      <AnimatedSection>
       <div className="mx-auto max-w-[1400px]">
         {/* Section Header */}
         <div className="mb-[clamp(30px,4vw,56px)] flex flex-wrap items-end justify-between gap-[20px]">
@@ -131,6 +134,7 @@ export default function Insights({ lang, t }: Props) {
           </div>
         </div>
       </div>
+      </AnimatedSection>
     </section>
   );
 }
