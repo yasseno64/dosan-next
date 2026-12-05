@@ -3,7 +3,7 @@ import "./global.css";
 import en from "../locales/en.json";
 import ar from "../locales/ar.json";
 import Navbar from "../components/Navbar";
-
+import Footer from "../components/Footer";
 const locale = { en, ar };
 
 const pageTitles = {
@@ -46,6 +46,7 @@ export default async function LangLayout({ children, params }: Props) {
       <body>
         <Navbar lang={lang} t={locale[lang].navbar} />
         {children}
+        <Footer lang={lang} t={locale[lang].footer} />
       </body>
     </html>
   );
