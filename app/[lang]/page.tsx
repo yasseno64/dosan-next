@@ -8,7 +8,7 @@ import Projects from "../components/Projects";
 import Partners from "../components/Partners"
 import Clients from "../components/Clients"
 import Insights from "../components/Insights";
-import CTASection from "../components/CTASection";
+
 import ar from "../locales/ar.json";
 import en from "../locales/en.json";
 
@@ -34,7 +34,6 @@ export default async function HomePage({
       <Partners lang={lang as "ar" | "en"} t={dict.Partners}/>
       <Clients lang={lang as "ar" | "en"} t={dict.ClientsMarquee}/>
       <Insights lang={lang as "ar" | "en"} t={dict.Insights} />
-      <CTASection lang={lang as "ar" | "en"} t={dict.CTA} />
     </div>
   );
 }

@@ -1,15 +1,5 @@
 import LangSwitcher from "./LangSwitcher";
 
-const links = [
-  "services",
-  "projects",
-  "partners",
-  "calculators",
-  "insights",
-  "about",
-  "contact",
-] as const;
-
 type Props = {
   lang: "en" | "ar";
   t: Record<string, string>;
@@ -17,6 +7,16 @@ type Props = {
 
 export default function Navbar({ lang, t }: Props) {
   const isArabic = lang === "ar";
+  const links = [
+    { key: "services", href: `/${lang}#services` },
+    { key: "projects", href: `/${lang}#projects` },
+    { key: "partners", href: `/${lang}#partners` },
+    { key: "calculators", href: `/${lang}#calculators` },
+    { key: "insights", href: `/${lang}#insights` },
+    { key: "about", href: `/${lang}/about` },
+    { key: "contact", href: `/${lang}#contact` },
+  ] as const;
+
   return (
     <header
       id="navbar"
@@ -35,10 +35,10 @@ export default function Navbar({ lang, t }: Props) {
       {/* Desktop Navigation */}
 
       <nav className="hidden md:flex min-w-0 flex-1 items-center gap-[clamp(10px,1.4vw,26px)] overflow-x-auto">
-        {links.map((key) => (
+        {links.map(({ key, href }) => (
           <a
             key={key}
-            href={`#${key}`}
+            href={href}
             className="flex-none whitespace-nowrap py-1.5 text-[11.5px] font-medium tracking-[0.3px] text-white underline decoration-transparent decoration-[1.3px] underline-offset-[7px] hover:decoration-[#24a88b]"
           >
             {t[key]}
@@ -107,10 +107,10 @@ export default function Navbar({ lang, t }: Props) {
             </div>
 
             <nav className="mt-2 flex flex-col">
-              {links.map((key) => (
+              {links.map(({ key, href }) => (
                 <a
                   key={key}
-                  href={`#${key}`}
+                  href={href}
                   className="flex items-center justify-between border-b border-white/10 py-4 text-base font-bold text-white transition hover:text-[#1cd2ad]"
                 >
                   <span>{t[key]}</span>

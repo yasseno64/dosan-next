@@ -3,6 +3,7 @@ import "./global.css";
 import en from "../locales/en.json";
 import ar from "../locales/ar.json";
 import Navbar from "../components/Navbar";
+import CTASection from "../components/CTASection";
 import Footer from "../components/Footer";
 const locale = { en, ar };
 
@@ -46,6 +47,7 @@ export default async function LangLayout({ children, params }: Props) {
       <body>
         <Navbar lang={lang} t={locale[lang].navbar} />
         {children}
+        <CTASection lang={lang} t={locale[lang].CTA} />
         <Footer lang={lang} t={locale[lang].footer} />
       </body>
     </html>
